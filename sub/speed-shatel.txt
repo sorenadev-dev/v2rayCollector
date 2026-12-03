@@ -1,18 +1,24 @@
 # VPN Checker - Speed Tested Configs (shatel)
-# Generated: 2026-12-02T21:04:58Z
+# Generated: 2026-12-03T00:12:48Z
 # IP: 192.168.2.40
-# Total Working: 4
+# Total Working: 6
 # Sorted by: Speed (desc), then Ping (asc)
 #
-# Speed: 40.60 Mbps | Ping: 108ms
-vless://d6eb8a46-e6a4-4891-b22e-dfaa609c6afd@153.76.190.31:2083?path=/vless-ws&security=tls&encryption=none&insecure=0&fp=ios&type=ws&allowInsecure=0&sni=speedtestmark.com#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20532051
+# Speed: 38.19 Mbps | Ping: 179ms
+ss://YWVzLTI1Ni1jZmI6VVRKQTU3eXBrMlhLUXBubQ==@185.135.86.175:9033#⚡03 | ⚡Telegram = t.me
 
-# Speed: 29.16 Mbps | Ping: 119ms
-ss://YWVzLTI1Ni1jZmI6dGtoSFZ4eGZNMlFFckJXZQ==@217.30.10.44:9062#🇵🇱02 | ⚡Telegram = t.me/ex_proxies
+# Speed: 13.19 Mbps | Ping: 341ms
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKR0RUb3dWejF6UWpjQTNJSTV1Nm1B@104.105.136.111:1081#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20694005
 
-# Speed: 6.96 Mbps | Ping: 457ms
+# Speed: 8.74 Mbps | Ping: 472ms
 ss://YWVzLTI1Ni1jZmI6cXdlclJFV1FAQA==@211.178.105.134:6123#%F0%9F%87%B0%F0%9F%87%B7KR-211.178.105.134-0277
 
-# Speed: 5.57 Mbps | Ping: 175ms
-ss://YWVzLTI1Ni1jZmI6VVRKQTU3eXBrMlhLUXBubQ==@185.135.86.175:9033#⚡03 | ⚡Telegram = t.me
+# Speed: 5.79 Mbps | Ping: 188ms
+ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206ZUNUWnN5dVc0d1p6MU11bFNreS9pdz09@31.56.7.237:9446#@ConfigV2RayNG
+
+# Speed: 5.62 Mbps | Ping: 128ms
+ss://YWVzLTI1Ni1jZmI6dGtoSFZ4eGZNMlFFckJXZQ==@217.30.10.44:9062#🇵🇱02 | ⚡Telegram = t.me/ex_proxies
+
+# Speed: 2.80 Mbps | Ping: 761ms
+vmess://eyJhZGQiOiIxNzAuMjM5Ljg2LjE3NiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1MzAwNWFjOC1lZWQxLTRlMzItODE4My03MTUyZTA5OTg3N2EiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvYXJraSIsInBjcyI6IiIsInBvcnQiOiI0MDcwOCIsInBzIjoiQ0wg8J+HqPCfh7EgfCBAUmF5ZGlrYWx4IHwgQ0NCMkQ4Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiIiLCJ2IjoiMiIsInZjbiI6IiJ9
 
