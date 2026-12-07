@@ -1,21 +1,18 @@
 # VPN Checker - Speed Tested Configs (shatel)
-# Generated: 2026-12-07T15:40:06Z
+# Generated: 2026-12-07T18:46:09Z
 # IP: 192.168.2.40
-# Total Working: 5
+# Total Working: 4
 # Sorted by: Speed (desc), then Ping (asc)
 #
-# Speed: 18.25 Mbps | Ping: 228ms
+# Speed: 24.47 Mbps | Ping: 109ms
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=&encryption=none&headerType=&type=tcp#@V2ray_confiig
+
+# Speed: 14.07 Mbps | Ping: 237ms
 trojan://a75243d0f5c2e31bd6c8c118b4f6442f81ad@176.122.173.224:443/?type=tcp&security=tls&sni=176.122.173.224&allowInsecure=1#🇺🇸6@exclavevpn
 
-# Speed: 18.07 Mbps | Ping: 374ms
+# Speed: 12.59 Mbps | Ping: 261ms
 ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@47.254.200.156:443#⚡02 | ⚡Telegram = t.me/ex_proxies
 
-# Speed: 17.76 Mbps | Ping: 260ms
+# Speed: 3.69 Mbps | Ping: 497ms
 ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@43.110.53.59:443#%F0%9F%87%BA%F0%9F%87%B8US-43.110.53.59-0550
-
-# Speed: 6.74 Mbps | Ping: 326ms
-vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgMTc0RDE4IiwiYWRkIjoiMTE2LjIwNi45Mi4xODAiLCJwb3J0IjoiNDQzIiwidHlwZSI6Im5vbmUiLCJpZCI6ImE3ZTI2NTQ1LTBmYjgtNGQ1MC05NGJjLTM3NDBkNTdhMzNlOCIsImFpZCI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsImhvc3QiOiIiLCJ0bHMiOiIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==
-
-# Speed: 6.52 Mbps | Ping: 258ms
-vmess://eyJ2IjoiMiIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMDhBMzFCIiwiYWRkIjoiNDMuMTczLjY3LjQyIiwicG9ydCI6IjQ3MTE2IiwiaWQiOiJmYzMzNDdlMi0wMDdkLTRjYWQtZmUyOC0zZDgwNjcyYzNjY2MiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiIiLCJhbHBuIjoiIn0=
 
