@@ -1,18 +1,15 @@
 # VPN Checker - Speed Tested Configs (shatel)
-# Generated: 2026-12-07T00:07:37Z
+# Generated: 2026-12-07T03:15:06Z
 # IP: 192.168.2.40
-# Total Working: 4
+# Total Working: 3
 # Sorted by: Speed (desc), then Ping (asc)
 #
-# Speed: 24.67 Mbps | Ping: 133ms
-ss://YWVzLTI1Ni1jZmI6UzJ6RHl5UGNtWk4yaDhFQw==@217.30.10.44:9076#🇵🇱01 | ⚡Telegram = t.me/ex_proxies
-
-# Speed: 23.86 Mbps | Ping: 130ms
-ss://YWVzLTI1Ni1jZmI6dGtoSFZ4eGZNMlFFckJXZQ==@217.30.10.44:9062#🇵🇱01 | ⚡Telegram = t.me/ex_proxies
-
-# Speed: 15.40 Mbps | Ping: 452ms
+# Speed: 19.62 Mbps | Ping: 340ms
 ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@43.110.53.59:443#%F0%9F%87%BA%F0%9F%87%B8US-43.110.53.59-0550
 
-# Speed: 14.61 Mbps | Ping: 247ms
+# Speed: 17.17 Mbps | Ping: 269ms
 trojan://a75243d0f5c2e31bd6c8c118b4f6442f81ad@176.122.173.224:443/?type=tcp&security=tls&sni=176.122.173.224&allowInsecure=1#🇺🇸6@exclavevpn
+
+# Speed: 11.68 Mbps | Ping: 118ms
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=&encryption=none&headerType=&type=tcp#@V2ray_confiig
 
