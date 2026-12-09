@@ -1,9 +1,18 @@
 # VPN Checker - Speed Tested Configs (shatel)
-# Generated: 2026-12-09T10:48:38Z
+# Generated: 2026-12-09T13:54:06Z
 # IP: 192.168.2.40
-# Total Working: 1
+# Total Working: 4
 # Sorted by: Speed (desc), then Ping (asc)
 #
-# Speed: 7.83 Mbps | Ping: 239ms
+# Speed: 11.75 Mbps | Ping: 4673ms
+vless://1f6c7131-2910-4e5e-9703-e489c4da0031@51.68.34.78:20275?encryption=none&host=51.68.34.78&path=/vless-5&security=none&type=ws#🪔4@oneclickvpnkeys
+
+# Speed: 9.74 Mbps | Ping: 258ms
 ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@68.183.227.236:8080#🇸🇬03 | ⚡Telegram = t.me/ex_proxies
+
+# Speed: 7.54 Mbps | Ping: 232ms
+vmess://eyJhZGQiOiI2NC44MS4zNS4xNzciLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjhhOGZlM2VkLWE5MzQtNDU5OS05NTlmLWZhZmQyMGQxY2I1OSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMjc5NTciLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDMwNDM0MyIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+
+# Speed: 6.83 Mbps | Ping: 108ms
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?encryption=none&security=none&type=tcp#@VPsave
 
