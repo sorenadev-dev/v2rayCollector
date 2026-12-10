@@ -1,12 +1,15 @@
 # VPN Checker - Speed Tested Configs (shatel)
-# Generated: 2026-12-10T14:39:23Z
+# Generated: 2026-12-10T17:45:13Z
 # IP: 192.168.2.40
-# Total Working: 2
+# Total Working: 3
 # Sorted by: Speed (desc), then Ping (asc)
 #
-# Speed: 18.45 Mbps | Ping: 241ms
-vmess://eyJhZGQiOiIxNTQuOS4yNDkuNzciLCJhaWQiOjAsImhvc3QiOiIxNTQuOS4yNDkuNzciLCJpZCI6ImIwODVkOGU2LTQyYzEtNGQyNC05ZDg4LWY1NWVjNWI2ODg0MiIsIm5ldCI6IndzIiwicGF0aCI6Ii9iMDg1ZDhlNiIsInBvcnQiOiIyMDI0NCIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgN0JBODg1Iiwic25pIjoiMTU0LjkuMjQ5Ljc3IiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+# Speed: 23.37 Mbps | Ping: 327ms
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=&encryption=none&headerType=&type=tcp#@V2ray_confiig
 
-# Speed: 6.76 Mbps | Ping: 243ms
+# Speed: 11.38 Mbps | Ping: 257ms
 ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@68.183.227.236:8080#🇸🇬09 | ⚡Telegram = t.me/ex_proxies
+
+# Speed: 9.94 Mbps | Ping: 232ms
+vmess://eyJhZGQiOiIxNTQuOS4yNDkuNzciLCJhaWQiOjAsImhvc3QiOiIxNTQuOS4yNDkuNzciLCJpZCI6ImIwODVkOGU2LTQyYzEtNGQyNC05ZDg4LWY1NWVjNWI2ODg0MiIsIm5ldCI6IndzIiwicGF0aCI6Ii9iMDg1ZDhlNiIsInBvcnQiOiIyMDI0NCIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgN0JBODg1Iiwic25pIjoiMTU0LjkuMjQ5Ljc3IiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 
