@@ -1,18 +1,9 @@
 # VPN Checker - Speed Tested Configs (shatel)
-# Generated: 2026-12-10T08:26:09Z
+# Generated: 2026-12-10T11:32:39Z
 # IP: 192.168.2.40
-# Total Working: 4
+# Total Working: 1
 # Sorted by: Speed (desc), then Ping (asc)
 #
-# Speed: 16.95 Mbps | Ping: 238ms
+# Speed: 22.20 Mbps | Ping: 239ms
 vmess://eyJhZGQiOiIxNTQuOS4yNDkuNzciLCJhaWQiOjAsImhvc3QiOiIxNTQuOS4yNDkuNzciLCJpZCI6ImIwODVkOGU2LTQyYzEtNGQyNC05ZDg4LWY1NWVjNWI2ODg0MiIsIm5ldCI6IndzIiwicGF0aCI6Ii9iMDg1ZDhlNiIsInBvcnQiOiIyMDI0NCIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgN0JBODg1Iiwic25pIjoiMTU0LjkuMjQ5Ljc3IiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
-
-# Speed: 7.61 Mbps | Ping: 178ms
-vless://a12875f4-5f79-463c-8f16-6b4099ccb24c@216.9.226.74:2087?alpn=http%2F1.1&encryption=none&fp=chrome&host=216.9.226.74&path=%2Fyt-950c3a3b&security=tls&sni=216.9.226.74&type=ws#🆔ar14n24b%20🔒%20VL-WS-N/A%20❔%20XX%2015ms
-
-# Speed: 4.57 Mbps | Ping: 665ms
-vless://bb48557d-6406-4b2a-b371-86876221eee6@194.238.79.149:443?security=none&encryption=none&headerType=none&type=tcp#🆔ar14n24b%20🔓%20VL-TCP-N/A%20❔%20XX%2088ms
-
-# Speed: 3.03 Mbps | Ping: 550ms
-vless://a12875f4-5f79-463c-8f16-6b4099ccb24c@216.9.226.74:2083?alpn=h2&authority=&encryption=none&fp=chrome&security=tls&serviceName=insta-60e9ba15&sni=216.9.226.74&type=grpc#🆔ar14n24b%20🔒%20VL-GRPC-N/A%20❔%20XX%2012ms
 
