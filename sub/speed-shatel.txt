@@ -1,15 +1,12 @@
 # VPN Checker - Speed Tested Configs (shatel)
-# Generated: 2026-12-11T21:37:31Z
+# Generated: 2026-12-12T00:42:03Z
 # IP: 192.168.2.40
-# Total Working: 3
+# Total Working: 2
 # Sorted by: Speed (desc), then Ping (asc)
 #
-# Speed: 11.45 Mbps | Ping: 107ms
+# Speed: 15.24 Mbps | Ping: 111ms
 vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=&encryption=none&headerType=&type=tcp#@V2ray_confiig
 
-# Speed: 10.07 Mbps | Ping: 254ms
+# Speed: 11.68 Mbps | Ping: 260ms
 ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@68.183.227.236:8080#🇸🇬09 | ⚡Telegram = t.me/ex_proxies
-
-# Speed: 7.47 Mbps | Ping: 171ms
-vless://1f6c7131-2910-4e5e-9703-e489c4da0031@51.68.34.78:20275?encryption=none&host=51.68.34.78&path=/vless-5&security=none&type=ws#🪔4@oneclickvpnkeys
 
