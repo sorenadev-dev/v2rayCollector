@@ -1,12 +1,9 @@
 # VPN Checker - Speed Tested Configs (shatel)
-# Generated: 2026-12-13T01:26:01Z
+# Generated: 2026-12-13T05:18:20Z
 # IP: 192.168.2.40
-# Total Working: 2
+# Total Working: 1
 # Sorted by: Speed (desc), then Ping (asc)
 #
-# Speed: 30.86 Mbps | Ping: 124ms
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?encryption=none&security=none&type=tcp#🆔ar14n24b%20🔓%20VL-TCP-N/A%20❔%20XX%20109ms
-
-# Speed: 8.63 Mbps | Ping: 88ms
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206WW9POVdIUWdibEVZcTlZSFIyQUZhbWJLdDhBRGFkMFBJNUxjVVI3Sm5qOD06WnZFNnlPS1VTK0Yrek1lNTk4OU1ueDg0ZXQ2MVkzNzIzM3RYcU1xdFNtYz0=@5.8.34.93:8444?type=tcp#@OutlineReleasedKey
+# Speed: 0.01 Mbps | Ping: 321ms
+vless://225fd421-a6f4-42f4-82ee-02ba56525bb1@172.67.177.145:443?path=/408be874076591ed?ed=2560&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=auth-api-7e527c-gw.prod-relay-65065f.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=auth-api-7e527c-gw.prod-relay-65065f.workers.dev#AZARBAEJAB1@
 
