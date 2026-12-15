@@ -1,12 +1,15 @@
 # VPN Checker - Speed Tested Configs (shatel)
-# Generated: 2026-12-15T19:11:34Z
+# Generated: 2026-12-15T22:16:41Z
 # IP: 192.168.2.40
-# Total Working: 2
+# Total Working: 3
 # Sorted by: Speed (desc), then Ping (asc)
 #
-# Speed: 12.56 Mbps | Ping: 3491ms
-vmess://eyJhZGQiOiIyMy45NS4xMzMuMjIxIiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI0YmVkZmVkYi1kYmY0LTQzMjYtZjU5My1hZDVlNmY0OGIxOGEiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjU2NTM2IiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAzM0UyRTAiLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+# Speed: 34.56 Mbps | Ping: 118ms
+vmess://eyJhZGQiOiI4Mi4xNTIuMTkyLjExMCIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJCRSDwn4en8J+HqiB8IEBSYXlkaWthbHggfCAyMDBCRUQiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 
-# Speed: 5.55 Mbps | Ping: 338ms
+# Speed: 5.94 Mbps | Ping: 761ms
+vmess://eyJhZGQiOiIxNTguMTc4LjIzOS4zNiIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiMmRiZjdiNjMtMDFkMy00ZTRjLWI0ZTgtMGFhZjQ0ZDBhZmM0IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiI2MzM2MCIsInBzIjoiU0cg8J+HuPCfh6wgfCBAUmF5ZGlrYWx4IHwgMkNCNzExIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+
+# Speed: 4.11 Mbps | Ping: 336ms
 trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=193.123.160.109&allowInsecure=1&type=tcp&fp=chrome#🇯🇵02 | ⚡Telegram = t.me/ex_proxies
 
