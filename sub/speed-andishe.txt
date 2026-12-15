@@ -1,6 +1,21 @@
 # VPN Checker - Speed Tested Configs (andishe)
-# Generated: 2026-12-15T06:52:55Z
+# Generated: 2026-12-15T09:59:12Z
 # IP: 192.168.2.45
-# Total Working: 0
+# Total Working: 5
 # Sorted by: Speed (desc), then Ping (asc)
 #
+# Speed: 28.08 Mbps | Ping: 209ms
+vmess://eyJhZGQiOiIyMTcuMjE3LjIxMi4xNyIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJOTCDwn4ez8J+HsSB8IEBSYXlkaWthbHggfCA1RTM2QTMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+
+# Speed: 21.81 Mbps | Ping: 96ms
+vmess://eyJhZGQiOiI5NS4xNTUuMTMxLjExNCIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoiTkwg8J+Hs/Cfh7EgfCBAUmF5ZGlrYWx4IHwgNEQ0RTREIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+
+# Speed: 17.39 Mbps | Ping: 258ms
+vmess://eyJhZGQiOiIxNzguODMuMTE0Ljk2IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJTRyDwn4e48J+HrCB8IEBSYXlkaWthbHggfCBCRDQzNTAiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+
+# Speed: 7.42 Mbps | Ping: 256ms
+vmess://eyJhZGQiOiIyMy45NS4xMzMuMjIxIiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI0YmVkZmVkYi1kYmY0LTQzMjYtZjU5My1hZDVlNmY0OGIxOGEiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjU2NTM2IiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAzM0UyRTAiLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+
+# Speed: 3.75 Mbps | Ping: 695ms
+vless://9500bd08-1f96-44ec-b03b-bc6861b6dcb0@144.31.174.8:2083?path=%2Fvless-ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=onecloudstream.com#🆔soskeynet%20🔒%20VL-WS-N/A%20🇳🇱%20NL%20110ms
+
