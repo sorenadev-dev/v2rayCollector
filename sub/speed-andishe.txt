@@ -1,12 +1,18 @@
 # VPN Checker - Speed Tested Configs (andishe)
-# Generated: 2026-12-26T03:25:10Z
+# Generated: 2026-12-26T06:30:29Z
 # IP: 192.168.2.45
-# Total Working: 2
+# Total Working: 4
 # Sorted by: Speed (desc), then Ping (asc)
 #
-# Speed: 14.74 Mbps | Ping: 263ms
+# Speed: 30.26 Mbps | Ping: 190ms
+ss://YWVzLTI1Ni1jZmI6cVlFTjVIWDRKS2VWQ2RFQw==@91.201.65.122:9039#%F0%9F%87%AE%F0%9F%87%B9IT-91.201.65.122-6222
+
+# Speed: 23.36 Mbps | Ping: 163ms
+ss://YWVzLTI1Ni1jZmI6OVh3WXlac0s4U056UUR0WQ==@91.201.65.122:9059#%F0%9F%87%AE%F0%9F%87%B9IT-91.201.65.122-6052
+
+# Speed: 11.03 Mbps | Ping: 275ms
 vmess://eyJ2IjoiMiIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNzkyNUJEIiwiYWRkIjoiMTUuMjA0LjEwNi4xNjciLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==
 
-# Speed: 0.01 Mbps | Ping: 88ms
-vless://e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f@172.66.47.45:443?encryption=none&type=ws&security=tls&sni=EZAcCESS-pROjECt-F62c30.PAGES.dEv&alpn=http/1.1&fp=chrome&host=ezaccess-project-f62c30.pages.dev&path=/eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=#@VPsave
+# Speed: 10.53 Mbps | Ping: 246ms
+trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443/?type=tcp&security=tls&sni=43.156.36.253&allowInsecure=1&fp=chrome#[25461] - Telegram : @V2All
 
