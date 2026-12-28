@@ -1,15 +1,21 @@
 # VPN Checker - Speed Tested Configs (andishe)
-# Generated: 2026-12-27T22:30:05Z
+# Generated: 2026-12-28T01:35:05Z
 # IP: 192.168.2.45
-# Total Working: 3
+# Total Working: 5
 # Sorted by: Speed (desc), then Ping (asc)
 #
-# Speed: 22.44 Mbps | Ping: 224ms
-vmess://eyJhZGQiOiI2Ni4xNTQuMTAxLjkxIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImUwYjMxMGYxLWRmMzUtNGIyYS04OTUzLTBlNDllNjYxZWNiOCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMjA4MyIsInBzIjoiQ0Eg8J+HqPCfh6YgfCBAUmF5ZGlrYWx4IHwgM0U0NkRFIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiIiLCJ2IjoiMiJ9
+# Speed: 23.59 Mbps | Ping: 233ms
+vmess://eyJhZGQiOiI2Ni4xNTQuMTAxLjkxIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImUwYjMxMGYxLWRmMzUtNGIyYS04OTUzLTBlNDllNjYxZWNiOCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoyMDgzLCJwcyI6IkNBIPCfh6jwn4emIHwgQFJheWRpa2FseCB8IDNFNDZERSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6IiIsInYiOiIyIiwibmFtZSI6IkNBIPCfh6jwn4emIHwgQFJheWRpa2FseCB8IDNFNDZERSJ9
 
-# Speed: 19.94 Mbps | Ping: 173ms
-ss://YWVzLTI1Ni1jZmI6OVh3WXlac0s4U056UUR0WQ==@91.201.65.122:9059#🇮🇹01 | ⚡Telegram = t.me/ex_proxies
+# Speed: 14.18 Mbps | Ping: 248ms
+trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443/?type=tcp&security=tls&sni=43.156.36.253&allowInsecure=1&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC04%20%7C%20NetFreedom0%20
 
-# Speed: 2.87 Mbps | Ping: 245ms
-trojan://7791bb300c8e7840b29e95b062148425@154.23.160.126:8444?allowInsecure=1&fp=chrome#⚡07 | ⚡Telegram = t.me/ex_proxies
+# Speed: 3.05 Mbps | Ping: 184ms
+ss://YWVzLTI1Ni1jZmI6cDV3U2tiMnVNM3BLU1Mzag==@91.201.65.122:9074#🇮🇹02 | ⚡Telegram = t.me/ex_proxies
+
+# Speed: 3.01 Mbps | Ping: 177ms
+ss://YWVzLTI1Ni1jZmI6cVlFTjVIWDRKS2VWQ2RFQw==@91.201.65.122:9039#🇮🇹01 | ⚡Telegram = t.me/ex_proxies
+
+# Speed: 2.89 Mbps | Ping: 171ms
+ss://YWVzLTI1Ni1jZmI6U241QjdqVHFyNzZhQ0pUOA==@91.201.65.122:9097#🇮🇹05 | ⚡Telegram = t.me/ex_proxies
 
