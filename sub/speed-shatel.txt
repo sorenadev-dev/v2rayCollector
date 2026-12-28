@@ -1,9 +1,27 @@
 # VPN Checker - Speed Tested Configs (shatel)
-# Generated: 2026-12-27T22:29:06Z
+# Generated: 2026-12-28T01:37:09Z
 # IP: 192.168.2.40
-# Total Working: 1
+# Total Working: 7
 # Sorted by: Speed (desc), then Ping (asc)
 #
-# Speed: 2.93 Mbps | Ping: 215ms
+# Speed: 24.52 Mbps | Ping: 232ms
+vmess://eyJhZGQiOiI2Ni4xNTQuMTAxLjkxIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImUwYjMxMGYxLWRmMzUtNGIyYS04OTUzLTBlNDllNjYxZWNiOCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoyMDgzLCJwcyI6IkNBIPCfh6jwn4emIHwgQFJheWRpa2FseCB8IDNFNDZERSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6IiIsInYiOiIyIiwibmFtZSI6IkNBIPCfh6jwn4emIHwgQFJheWRpa2FseCB8IDNFNDZERSJ9
+
+# Speed: 8.98 Mbps | Ping: 248ms
+trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443/?type=tcp&security=tls&sni=43.156.36.253&allowInsecure=1&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC04%20%7C%20NetFreedom0%20
+
+# Speed: 5.08 Mbps | Ping: 178ms
 ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206emNQQXozU2oycUhwNHdDT1ErbXpnQT09@149.28.234.125:443#🇺🇸27@shadowsockskeys
+
+# Speed: 3.20 Mbps | Ping: 193ms
+ss://YWVzLTI1Ni1jZmI6OVh3WXlac0s4U056UUR0WQ==@91.201.65.122:9059#🇮🇹01 | ⚡Telegram = t.me/ex_proxies
+
+# Speed: 3.04 Mbps | Ping: 166ms
+ss://YWVzLTI1Ni1jZmI6Rkc1ZGRMc01QYlY1Q3V0RQ==@91.201.65.122:9050#🇮🇹03 | ⚡Telegram = t.me/ex_proxies
+
+# Speed: 2.97 Mbps | Ping: 177ms
+ss://YWVzLTI1Ni1jZmI6cDV3U2tiMnVNM3BLU1Mzag==@91.201.65.122:9074#🇮🇹02 | ⚡Telegram = t.me/ex_proxies
+
+# Speed: 2.68 Mbps | Ping: 185ms
+ss://YWVzLTI1Ni1jZmI6YjhLa05EakVkNVFxRnlSbQ==@91.201.65.122:9002#🇮🇹02 | ⚡Telegram = t.me/ex_proxies
 
