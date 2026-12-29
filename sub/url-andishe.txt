@@ -1,265 +1,295 @@
 # VPN Checker - URL Tested Configs (andishe)
-# Generated: 2026-12-28T23:08:16Z
-# Total Working: 87
+# Generated: 2026-12-29T02:13:07Z
+# Total Working: 97
 #
+# Ping: 83ms
+vless://e081da45-9fae-4687-9376-f9a6a0dbbe83@104.20.28.233:443?path=/id-amz&security=tls&encryption=none&insecure=0&host=e33xr.qzz.io&fp=chrome&type=ws&allowInsecure=0&sni=e33xr.qzz.io#@ConfigV2RayNG
+
+# Ping: 91ms
+vmess://eyJhZGQiOiIxODguMTE0Ljk3LjYiLCJhaWQiOiIwIiwiYWxwbiI6Imh0dHAvMS4xIiwiZnAiOiJjaHJvbWUiLCJob3N0Ijoid3d3LmdwdGNsb3VkYWkuY29tIiwiaWQiOiJlNzBhNWI3MC1mNjNjLTQ0NTAtYWY4Yi05NDk5MGNkZjgwYzAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdHJ1dGgiLCJwb3J0IjoiNDQzIiwicHMiOiJDQSDwn4eo8J+HpiB8IEBSYXlkaWthbHggfCA3MTNCREIiLCJzY3kiOiJhdXRvIiwic25pIjoid3d3LmdwdGNsb3VkYWkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+
+# Ping: 93ms
+trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#@pass_net 4
+
+# Ping: 95ms
+vless://3e06b1db-2efb-446e-ba2d-68850dfd2f9d@104.26.13.31:8080?sni=ip.sb&type=ws&host=bdfba-cool-tree-b580.v8fz4kbv.workers.dev&path=/#🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬
+
+# Ping: 96ms
+vless://e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f@172.66.47.45:443?encryption=none&type=ws&security=tls&sni=EZAcCESS-pROjECt-F62c30.PAGES.dEv&alpn=http/1.1&fp=chrome&host=ezaccess-project-f62c30.pages.dev&path=/eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=#@VPsave
+
+# Ping: 96ms
+vless://2e305ebe-f6e6-4689-b32f-cd04ab5ff541@188.114.96.9:443?path=/vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev&fp=chrome&type=ws&allowInsecure=0&sni=IdB8ONMVbntuYT5t7t6cEJfw8vLrb.paGEs.DeV#@Tarkshodeh 🇨🇵
+
 # Ping: 101ms
 vless://40cc9b52-25b8-4cd5-8b45-715ae26e6baf@163.172.214.188:80?security=none&type=ws&path=/vless/&host=sc-thenetherlands1.09vpn.com&packetEncoding=xudp&sni=sc-thenetherlands1.09vpn.com#@proxy_online_net
 
-# Ping: 101ms
-vmess://eyJhZGQiOiIxODguMTE0Ljk3LjYiLCJhaWQiOiIwIiwiYWxwbiI6Imh0dHAvMS4xIiwiZnAiOiJjaHJvbWUiLCJob3N0Ijoid3d3LmdwdGNsb3VkYWkuY29tIiwiaWQiOiJlNzBhNWI3MC1mNjNjLTQ0NTAtYWY4Yi05NDk5MGNkZjgwYzAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdHJ1dGgiLCJwb3J0IjoiNDQzIiwicHMiOiJDQSDwn4eo8J+HpiB8IEBSYXlkaWthbHggfCA3MTNCREIiLCJzY3kiOiJhdXRvIiwic25pIjoid3d3LmdwdGNsb3VkYWkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
-
 # Ping: 102ms
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.210:8080#@ConfigV2RayNG
-
-# Ping: 103ms
-trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#@pass_net 4
-
-# Ping: 105ms
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.204:8080#V2rayng_Fast
-
-# Ping: 106ms
-vless://fc66f21f-419c-41ff-8753-2c4c96a29dfd@157.90.163.56:443/?type=ws&encryption=none&flow=&host=nam.node-37.ir&security=tls&sni=nam.node-37.ir&allowInsecure=1&fp=chrome#🇳🇱28@exclavevpn
-
-# Ping: 106ms
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.190:8080#@ConfigV2RayNG
-
-# Ping: 106ms
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.168:8080#@ConfigV2RayNG
-
-# Ping: 107ms
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.223:8080#@ConfigV2RayNG
 
-# Ping: 110ms
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080?type=tcp#
-
-# Ping: 111ms
-vmess://eyJhZGQiOiIxNzIuNjcuMTU2LjEyMSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LmdwdGNsb3VkYWkuY29tIiwiaWQiOiJlNzBhNWI3MC1mNjNjLTQ0NTAtYWY4Yi05NDk5MGNkZjgwYzAiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdHJ1dGgiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBGM0I5QzkiLCJzY3kiOiJhdXRvIiwic25pIjoid3d3LmdwdGNsb3VkYWkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=
-
-# Ping: 112ms
+# Ping: 102ms
 ss://YWVzLTI1Ni1jZmI6UzJ6RHl5UGNtWk4yaDhFQw==@217.30.10.44:9076#🇵🇱01 | ⚡Telegram = t.me/ex_proxies
 
-# Ping: 112ms
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.186:8080#[
-
-# Ping: 117ms
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.215:8080#%40proxy_kafee%20%F0%9F%9A%87
-
-# Ping: 118ms
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.61.37:8080#%F0%9F%87%AC%F0%9F%87%A7GB-146.70.61.37-3342
-
-# Ping: 118ms
-vmess://eyJ2IjoiMiIsInBzIjoiQ0Eg8J+HqPCfh6YgfCBAUmF5ZGlrYWx4IHwgRDExQzMxIiwiYWRkIjoiMTg4LjExNC45Ny4xIiwicG9ydCI6IjQ0MyIsImlkIjoiYmExMTE2ZTItOGMyZi00ZTNkLThlNTAtYzk1NDM2MGNmOTcwIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6Ind3dy53aW5kb3dzc2VhcmNodG9vbHMuY29tIiwicGF0aCI6Ii90cnV0aCIsInRscyI6InRscyIsInNuaSI6Ind3dy53aW5kb3dzc2VhcmNodG9vbHMuY29tIiwiYWxwbiI6IiIsImZwIjoiIiwiaW5zZWN1cmUiOiIwIiwicGNzIjoiIiwidmNuIjoiIiwiZWNoIjoiIiwicHF2IjoiIn0=
-
-# Ping: 122ms
+# Ping: 104ms
 vmess://eyJhZGQiOiIxMDQuMjEuMTUuMjUxIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsImlkIjoiYmExMTE2ZTItOGMyZi00ZTNkLThlNTAtYzk1NDM2MGNmOTcwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicG9ydCI6IjQ0MyIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNEU4RDBDIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiJ9
 
-# Ping: 124ms
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.198:8080
+# Ping: 108ms
+vmess://eyJhZGQiOiI1Ny4xMjkuMTMyLjIyMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJhMjVjYmYxMS0yOTA4LTRhMWItYTNhOC05YTU3MTc3N2RjYTMiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MvIiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiJHQiDwn4es8J+HpyB8IEBSYXlkaWthbHggfCA0Qjk3OTMiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=
 
-# Ping: 128ms
-vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@81.2.237.88:8443?allowInsecure=0&alpn=h2,http/1.1&encryption=none&fp=chrome&headerType=none&security=tls&sni=arubcheck2.footballfantasyforum.com&type=tcp#⚡10 | ⚡Telegram = t.me/ex_proxies
+# Ping: 109ms
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.168:8080#@ConfigV2RayNG
 
-# Ping: 128ms
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?path=%2F&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#🆔v2ray1_ng%20🔒%20VL-WS-N/A%20❔%20XX%2034ms
+# Ping: 109ms
+vless://50414e45-4c5f-5a45-5553-6f51879c0594@104.21.74.214:2096?security=tls&fp=chrome&sni=levikoconfig.levikogjgfdd.ir&type=ws&headerType=none&host=levikoconfig.levikogjgfdd.ir&path=/#🚀@VPNine1
 
-# Ping: 136ms
-ss://YWVzLTI1Ni1jZmI6R0E5S3plRWd2ZnhOcmdtTQ==@5.188.181.201:9019#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4980
+# Ping: 109ms
+vless://fc66f21f-419c-41ff-8753-2c4c96a29dfd@157.90.163.56:443/?type=ws&encryption=none&flow=&host=nam.node-37.ir&security=tls&sni=nam.node-37.ir&allowInsecure=1&fp=chrome#🇳🇱28@exclavevpn
 
-# Ping: 140ms
-ss://YWVzLTI1Ni1jZmI6VmNGdXlYdk5EMnlRV1NGWQ==@5.188.181.201:9054#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4973
+# Ping: 110ms
+vless://531f2275-df96-46a1-be70-e654f0ed402f@104.16.250.250:8443?security=tls&fp=chrome&sni=worker3.hemip3575.workers.dev&type=ws&headerType=none&host=worker3.hemip3575.workers.dev&path=%2F#🆔ar14n24b%20🔒%20VL-WS-N/A%20❔%20XX%207ms
 
-# Ping: 141ms
-vmess://eyJhZGQiOiIxMDQuMTcuMjI5LjEwMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiJjaHJvbWUiLCJob3N0Ijoid3d3LndpbmRvd3NzZWFyY2h0b29scy5jb20iLCJpZCI6ImJhMTExNmUyLThjMmYtNGUzZC04ZTUwLWM5NTQzNjBjZjk3MCIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii90cnV0aCIsInBjcyI6IiIsInBvcnQiOiI0NDMiLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDQzMDkzMyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9
-
-# Ping: 145ms
-ss://YWVzLTI1Ni1jZmI6SmRtUks5Z01FcUZnczhuUA==@5.188.181.201:9003#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4981
-
-# Ping: 156ms
-ss://YWVzLTI1Ni1jZmI6WFB0ekE5c0N1ZzNTUFI0Yw==@5.188.181.201:9025#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4977
-
-# Ping: 164ms
-ss://YWVzLTI1Ni1jZmI6R2VyZWdldFI4Y3ZRSHpZcg==@5.188.181.201:9030#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-7341
-
-# Ping: 166ms
-ss://YWVzLTI1Ni1jZmI6cDl6NUJWQURIMllGczNNTg==@5.188.181.201:9040#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4976
-
-# Ping: 170ms
-ss://YWVzLTI1Ni1jZmI6U0JNN1I4ODNqQm1ucWU2Qw==@91.201.65.122:9053#🇮🇹02 | ⚡Telegram = t.me/ex_proxies
-
-# Ping: 170ms
-ss://YWVzLTI1Ni1jZmI6TTN0MlpFUWNNR1JXQmpSYQ==@5.188.181.201:9011#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4978
-
-# Ping: 172ms
-ss://YWVzLTI1Ni1jZmI6RVhOM1MzZVFwakU3RUp1OA==@5.188.181.201:9027#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4974
-
-# Ping: 173ms
-ss://YWVzLTI1Ni1jZmI6cVlFTjVIWDRKS2VWQ2RFQw==@91.201.65.122:9039#🇮🇹04 | ⚡Telegram = t.me/ex_proxies
-
-# Ping: 177ms
-ss://YWVzLTI1Ni1jZmI6cDV3U2tiMnVNM3BLU1Mzag==@91.201.65.122:9074#🇮🇹02 | ⚡Telegram = t.me/ex_proxies
-
-# Ping: 178ms
-ss://YWVzLTI1Ni1jZmI6U241QjdqVHFyNzZhQ0pUOA==@91.201.65.122:9097#🇮🇹03 | ⚡Telegram = t.me/ex_proxies
-
-# Ping: 179ms
-ss://YWVzLTI1Ni1jZmI6OVh3WXlac0s4U056UUR0WQ==@91.201.65.122:9059#🇮🇹02 | ⚡Telegram = t.me/ex_proxies
-
-# Ping: 182ms
-ss://YWVzLTI1Ni1jZmI6YjhLa05EakVkNVFxRnlSbQ==@91.201.65.122:9002#🇮🇹06 | ⚡Telegram = t.me/ex_proxies
-
-# Ping: 183ms
-ss://YWVzLTI1Ni1jZmI6Rkc1ZGRMc01QYlY1Q3V0RQ==@91.201.65.122:9050#%F0%9F%87%AE%F0%9F%87%B9IT-91.201.65.122-5098
-
-# Ping: 186ms
-vmess://eyJ2IjoiMiIsInBzIjoiQ0Eg8J+HqPCfh6YgfCBAUmF5ZGlrYWx4IHwgRjk2NUU0IiwicG9ydCI6IjQ0MyIsImlkIjoiODBiZTJkZWItM2IyNy00Nzc1LTliZDEtN2YyYTJiOWMyNjFiIiwiYWRkIjoiMTg4LjExNC45Ni4xIiwibmV0Ijoid3MiLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwic2N5IjoiYXV0byIsInNuaSI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsImZwIjoiY2hyb21lIiwicGF0aCI6Ii90cnV0aCIsInRscyI6InRscyJ9
-
-# Ping: 187ms
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.154.136.124:19999#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20263790
-
-# Ping: 188ms
-ss://YWVzLTI1Ni1jZmI6UzdLd1V1N3lCeTU4UzNHYQ==@5.188.181.201:9042#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-7336
-
-# Ping: 189ms
-ss://YWVzLTI1Ni1jZmI6WkVUNTlMRjZEdkNDOEtWdA==@5.188.181.201:9005#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4975
-
-# Ping: 194ms
-vmess://eyJhZGQiOiIxODguMTE0Ljk2LjIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsImlkIjoiODBiZTJkZWItM2IyNy00Nzc1LTliZDEtN2YyYTJiOWMyNjFiIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicG9ydCI6IjQ0MyIsInBzIjoiQ0Eg8J+HqPCfh6YgfCBAUmF5ZGlrYWx4IHwgQzMzRDkxIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiJ9
-
-# Ping: 195ms
-ss://YWVzLTI1Ni1jZmI6VTZxbllSaGZ5RG1uOHNnbg==@5.188.181.201:9041#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-5208
-
-# Ping: 202ms
-ss://YWVzLTI1Ni1jZmI6VHlOa0dtcDloczZlR3BESw==@91.201.65.122:9092#%F0%9F%87%AE%F0%9F%87%B9IT-91.201.65.122-5091
-
-# Ping: 202ms
-vmess://eyJhZGQiOiIxNzIuNjcuMTUzLjEyNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwiaWQiOiI4MGJlMmRlYi0zYjI3LTQ3NzUtOWJkMS03ZjJhMmI5YzI2MWIiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdHJ1dGgiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA0M0M0MDQiLCJzY3kiOiJhdXRvIiwic25pIjoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=
-
-# Ping: 227ms
-vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.26.0.1:2052?path=%2Frain1226&security=none&encryption=none&host=eu02.123450908.xyz&type=ws#🆔v2ray1_ng%20🔓%20VL-WS-N/A%20❔%20XX%2038ms
-
-# Ping: 232ms
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@140.248.145.242:443?&security=tls&fp=chrome&alpn=http/1.1&sni=piracy-android.video-streams.org&type=ws&headerType=none&host=piracy-android.video-streams.org&path=/ws#@proxy_online_net
-
-# Ping: 238ms
-vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?encryption=none&type=ws&path=%2F&host=uae.unixzone.us#🆔configx2ray%20🔓%20VL-WS-N/A%20❔%20XX%20180ms
-
-# Ping: 246ms
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.157:8080
-
-# Ping: 249ms
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMQ3Zwcy0xOTktMTY4LTEzNi0xOTMtYmFrODQ0Mw==@49.51.39.148:443#@V2rayNGVPN > کانفیگ رایگان
-
-# Ping: 249ms
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.129.242:443?encryption=none&fp=firefox&host=joyfuller-altruists.quick-cdn.net&path=%2Fws&security=tls&sni=joyfuller-altruists.quick-cdn.net&type=ws#🆔ar14n24b%20🔒%20VL-WS-N/A%20❔%20XX%2015ms
-
-# Ping: 256ms
-trojan://fa44af33-4a12-4967-838a-23cbf2c1b21f@38.106.19.247:22301?security=tls&sni=qwec35.sadmartini.com#%F0%9F%87%BA%F0%9F%87%B8US-38.106.19.247-0627
-
-# Ping: 260ms
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@68.183.227.4:8080#🇸🇬07 | ⚡Telegram = t.me/ex_proxies
-
-# Ping: 264ms
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.161.242:443?path=/ws&security=tls&encryption=none&host=barbered-mattocks.video-streams.org&fp=chrome&type=ws&allowInsecure=0&sni=barbered-mattocks.video-streams.org#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20921935
-
-# Ping: 266ms
-vmess://eyJhZGQiOiIxNDkuODguMjMuMjA3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjE4MDAwIiwicHMiOiLYs9ix2YjYsdmH2KfbjCDYsdin24zar9in2YYg2Ygg2b7Ysdiz2LHYudiqIDogQHYycmF5dnBubyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
-
-# Ping: 269ms
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@68.183.227.236:8080#🇸🇬14 | ⚡Telegram = t.me/ex_proxies
-
-# Ping: 270ms
-vmess://eyJhZGQiOiI0Ny44Ni4xOTguNzUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InJlYWxuYW1lLmNoaW5hdGVsZWNvbWhrLmNvbSIsImlkIjoiZjBkMzk4N2YtODRmNS00MTdkLTk1YWQtMmEyZjNkZjJhMDBjIiwibmV0Ijoid3MiLCJwYXRoIjoiL3Nwbi5odG1sIiwicG9ydCI6IjgwIiwicHMiOiJISyDwn4et8J+HsCB8IEBSYXlkaWthbHggfCBGMTJBRjAiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
-
-# Ping: 281ms
-vmess://eyJhZGQiOiI0Ny44My4xNzEuMTc2IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjU3ZjVjMmJkLWJiNzktNGZkOC1lZWExLWE4NGQxZGRmM2EyMSIsIm5ldCI6IndzIiwicGF0aCI6Ii8iLCJwb3J0IjoyMDI5MiwicHMiOiJISyDwn4et8J+HsCB8IEBSYXlkaWthbHggfCBERkRCQkMiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJuYW1lIjoiSEsg8J+HrfCfh7AgfCBAUmF5ZGlrYWx4IHwgREZEQkJDIn0=
-
-# Ping: 308ms
-vmess://eyJhZGQiOiIxMDMuMjI1LjIyLjU0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ3d3cuYmluZy5jb20iLCJpZCI6IjE3ZTQyYTUwLWRlYmUtNDYxZC05MWVhLTBmY2EzYjk5ZmI5ZiIsIm5hbWUiOiJISyDwn4et8J+HsCB8IEBSYXlkaWthbHggfCA0MUY2MzEiLCJuZXQiOiJ3cyIsInBhdGgiOiIvMTdlNDJhNTAtZGViZS00NjFkLTkxZWEtMGZjYTNiOTlmYjlmLXZtIiwicG9ydCI6NTY3ODAsInBzIjoiSEsg8J+HrfCfh7AgfCBAUmF5ZGlrYWx4IHwgNDFGNjMxIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
-
-# Ping: 312ms
-vless://76fbf097-5e11-4d39-9cb5-838960308c98@141.193.213.21:2096?vcn=specialforces.asia&path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&alpn=h2&encryption=none&host=specialforces.asia&fp=chrome&type=ws&allowInsecure=0&sni=specialforces.asia#🆔ar14n24b%20🔒%20VL-WS-N/A%20❔%20XX%206ms
-
-# Ping: 322ms
-trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@3.38.185.207:443?security=tls&sni=3.38.185.207#%F0%9F%87%B0%F0%9F%87%B7KR-3.38.185.207-0844
-
-# Ping: 325ms
-vless://76fbf097-5e11-4d39-9cb5-838960308c98@141.193.213.20:2096?vcn=specialforces.asia&path=/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&security=tls&encryption=none&insecure=0&host=specialforces.asia&fp=chrome&type=ws&allowInsecure=0&sni=specialforces.asia#Tel@MARAMBASHI 🇬🇧
-
-# Ping: 333ms
-trojan://7791bb300c8e7840b29e95b062148425@154.23.160.126:8444?allowInsecure=1&fp=chrome#⚡18 | ⚡Telegram = t.me/ex_proxies
-
-# Ping: 340ms
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D512&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#🆔ar14n24b%20🔒%20VL-WS-N/A%20❔%20XX%207ms
-
-# Ping: 341ms
-trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=193.123.160.109&allowInsecure=1&type=tcp#🇯🇵JP-🚀@VPNine1
-
-# Ping: 344ms
-trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&sni=43.200.1.210#🇰🇷252497 | ⚡️Telegram = t.me/SOSkeyNET
-
-# Ping: 376ms
+# Ping: 111ms
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.180:8080#@ConfigV2RayNG
 
-# Ping: 377ms
-vmess://eyJ2IjoiMiIsInBzIjoiS1Ig8J+HsPCfh7cgfCBAUmF5ZGlrYWx4IHwgQzFCQkY3IiwiYWRkIjoiMTMyLjE0NS44MC4yMzAiLCJwb3J0IjoiODAiLCJpZCI6IjUxNTU4NjBlLWQwN2QtNDZjMy05MTI4LTNhZmJkODQ2MjZjNyIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoiIiwidGxzIjoiIiwicGF0aCI6Ii9jY3R2MTMubTN1OCIsImhvc3QiOiJudWxsIn0=
+# Ping: 112ms
+vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@152.228.162.19:80?path=%2Fvless%2F&security=none&encryption=none&type=ws#🆔ar14n24b%20🔓%20VL-WS-N/A%20❔%20XX%20down
 
-# Ping: 415ms
-vmess://eyJhZGQiOiIxMDQuMjcuMC4xIiwiYWlkIjoiMCIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xNbnNaVU40LyIsInBvcnQiOiI4NDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBCQTNEOEYiLCJzY3kiOiJhdXRvIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJ0ZXN0X25hbWUiOiJVUzM2IiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+# Ping: 113ms
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.204:8080#V2rayng_Fast
 
-# Ping: 444ms
-vless://b538377e-c372-414d-bd02-becfed21852f@162.159.249.219:443?path=/u7HtaBd&security=tls&encryption=none&insecure=0&host=shazam.wbciran.com&fp=chrome&type=ws&allowInsecure=0&sni=shazam.wbciran.com#@Nexus_Panell چنل تلگرام
+# Ping: 115ms
+vmess://eyJhZGQiOiIxNzIuNjcuMTU2LjEyMSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LmdwdGNsb3VkYWkuY29tIiwiaWQiOiJlNzBhNWI3MC1mNjNjLTQ0NTAtYWY4Yi05NDk5MGNkZjgwYzAiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdHJ1dGgiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBGM0I5QzkiLCJzY3kiOiJhdXRvIiwic25pIjoid3d3LmdwdGNsb3VkYWkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=
 
-# Ping: 530ms
-vmess://eyJhZGQiOiIxMDQuMTguMC4xIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6ImNocm9tZSIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xNbnNaVU40LyIsInBvcnQiOiI4NDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBENkI4ODMiLCJzY3kiOiJhdXRvIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+# Ping: 115ms
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?path=%2F&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#🆔v2ray1_ng%20🔒%20VL-WS-N/A%20❔%20XX%2034ms
 
-# Ping: 541ms
+# Ping: 115ms
+vless://767b6340-96dc-4aa0-8013-a8af7513d920@172.67.161.104:443?host=c7dabe95.proxy-978.pages.dev&path=/&security=tls&sni=c7dabe95.proxy-978.pages.dev&type=ws#[193225]
+
+# Ping: 115ms
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.157:8080
+
+# Ping: 116ms
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.190:8080#@ConfigV2RayNG
+
+# Ping: 117ms
+vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@81.2.237.88:8443?allowInsecure=0&alpn=h2,http/1.1&encryption=none&fp=chrome&headerType=none&security=tls&sni=arubcheck2.footballfantasyforum.com&type=tcp#⚡10 | ⚡Telegram = t.me/ex_proxies
+
+# Ping: 117ms
+ss://YWVzLTI1Ni1jZmI6ZFUzRFNOUzh3WVBYekVLdw==@5.188.181.201:9029#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4962
+
+# Ping: 119ms
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.206:8080#@ConfigV2RayNG
+
+# Ping: 120ms
+ss://YWVzLTI1Ni1jZmI6SmRtUks5Z01FcUZnczhuUA==@5.188.181.201:9003#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4981
+
+# Ping: 123ms
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.181:443#🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧
+
+# Ping: 126ms
+ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.61.37:8080#%F0%9F%87%AC%F0%9F%87%A7GB-146.70.61.37-3342
+
+# Ping: 126ms
+ss://YWVzLTI1Ni1jZmI6VWtYUnNYdlI2YnVETUcyWQ==@5.188.181.201:9001#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4982
+
+# Ping: 127ms
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080?type=tcp#
+
+# Ping: 129ms
+ss://YWVzLTI1Ni1jZmI6VTZxbllSaGZ5RG1uOHNnbg==@5.188.181.201:9041#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-5208
+
+# Ping: 139ms
+ss://YWVzLTI1Ni1jZmI6VE4yWXFnaHhlRkRLWmZMVQ==@5.188.181.201:9037#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-7339
+
+# Ping: 143ms
+ss://YWVzLTI1Ni1jZmI6UzdLd1V1N3lCeTU4UzNHYQ==@5.188.181.201:9042#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-7336
+
+# Ping: 144ms
+ss://YWVzLTI1Ni1jZmI6cDl6NUJWQURIMllGczNNTg==@5.188.181.201:9040#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4976
+
+# Ping: 151ms
+ss://YWVzLTI1Ni1jZmI6WFB0ekE5c0N1ZzNTUFI0Yw==@5.188.181.201:9025#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4977
+
+# Ping: 152ms
+ss://YWVzLTI1Ni1jZmI6TTN0MlpFUWNNR1JXQmpSYQ==@5.188.181.201:9011#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4978
+
+# Ping: 154ms
+ss://YWVzLTI1Ni1jZmI6WkVUNTlMRjZEdkNDOEtWdA==@5.188.181.201:9005#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4975
+
+# Ping: 158ms
+vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@5.61.28.51:443?encryption=none&security=tls&sni=v5p.sabermusic.ir&fp=chrome&type=tcp&headerType=none#Telegram%20%3A%20%40Daily_Configs
+
+# Ping: 160ms
+ss://YWVzLTI1Ni1jZmI6RVhOM1MzZVFwakU3RUp1OA==@5.188.181.201:9027#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4974
+
+# Ping: 161ms
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D512&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#🆔ar14n24b%20🔒%20VL-WS-N/A%20❔%20XX%207ms
+
+# Ping: 162ms
+vless://c29d39bd-92a4-45db-bb61-56013998617c@104.18.109.147:2052?type=ws&host=www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com&path=/Telegram-XV2ry2?ed=2048#🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬
+
+# Ping: 169ms
+ss://YWVzLTI1Ni1jZmI6VHlOa0dtcDloczZlR3BESw==@91.201.65.122:9092#%F0%9F%87%AE%F0%9F%87%B9IT-91.201.65.122-5091
+
+# Ping: 170ms
+ss://YWVzLTI1Ni1jZmI6Rkc1ZGRMc01QYlY1Q3V0RQ==@91.201.65.122:9050#%F0%9F%87%AE%F0%9F%87%B9IT-91.201.65.122-5098
+
+# Ping: 172ms
+ss://YWVzLTI1Ni1jZmI6U0JNN1I4ODNqQm1ucWU2Qw==@91.201.65.122:9053#🇮🇹02 | ⚡Telegram = t.me/ex_proxies
+
+# Ping: 174ms
+vmess://eyJ2IjoiMiIsInBzIjoiQ0Eg8J+HqPCfh6YgfCBAUmF5ZGlrYWx4IHwgRjk2NUU0IiwicG9ydCI6IjQ0MyIsImlkIjoiODBiZTJkZWItM2IyNy00Nzc1LTliZDEtN2YyYTJiOWMyNjFiIiwiYWRkIjoiMTg4LjExNC45Ni4xIiwibmV0Ijoid3MiLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwic2N5IjoiYXV0byIsInNuaSI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsImZwIjoiY2hyb21lIiwicGF0aCI6Ii90cnV0aCIsInRscyI6InRscyJ9
+
+# Ping: 179ms
+ss://YWVzLTI1Ni1jZmI6U241QjdqVHFyNzZhQ0pUOA==@91.201.65.122:9097#🇮🇹03 | ⚡Telegram = t.me/ex_proxies
+
+# Ping: 182ms
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.154.136.124:19999#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20263790
+
+# Ping: 186ms
+vmess://eyJhZGQiOiIxODguMTE0Ljk2LjIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsImlkIjoiODBiZTJkZWItM2IyNy00Nzc1LTliZDEtN2YyYTJiOWMyNjFiIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicG9ydCI6IjQ0MyIsInBzIjoiQ0Eg8J+HqPCfh6YgfCBAUmF5ZGlrYWx4IHwgQzMzRDkxIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiJ9
+
+# Ping: 189ms
+ss://YWVzLTI1Ni1jZmI6OVh3WXlac0s4U056UUR0WQ==@91.201.65.122:9059#🇮🇹02 | ⚡Telegram = t.me/ex_proxies
+
+# Ping: 193ms
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.198:8080
+
+# Ping: 204ms
+vmess://eyJhZGQiOiIxNzIuNjcuMTUzLjEyNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwiaWQiOiI4MGJlMmRlYi0zYjI3LTQ3NzUtOWJkMS03ZjJhMmI5YzI2MWIiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdHJ1dGgiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA0M0M0MDQiLCJzY3kiOiJhdXRvIiwic25pIjoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=
+
+# Ping: 211ms
+vless://ccf77c73-e06f-4bca-8fa7-08806ada8360@104.25.140.242:443?path=/ef76a487a3a6a1fb?ed=2560&security=tls&alpn=http/1.1&encryption=none&fm={"tcp":[{"settings":{"lengths":["0","104","1"],"delays":["0"],"packets":"tlshello","maxSplit":"0"},"type":"fragment"},{"settings":{"lengths":["114","1"],"delays":["1"],"packets":"1-1","maxSplit":"11"},"type":"fragment"}]}&insecure=0&host=micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev#AZARBAEJAB1@
+
+# Ping: 222ms
+vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?encryption=none&type=ws&path=%2F&host=uae.unixzone.us#🆔configx2ray%20🔓%20VL-WS-N/A%20❔%20XX%20180ms
+
+# Ping: 224ms
+vmess://eyJhZGQiOiIxMjkuMTQ2Ljc3LjI0OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmODM2YzczNi04N2ZjLTRmZGUtYWFiYy0wMDg1N2VjZGZmM2UiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvY2N0djEzLm0zdTgiLCJwb3J0IjoiMzk0OTUiLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDQ1MkVENSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiLS0tIiwidiI6IjIifQ==
+
+# Ping: 233ms
 vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.65.242:443?path=%2Fws&security=tls&encryption=none&host=barbered-mattocks.video-streams.org&fp=chrome&type=ws&allowInsecure=0&sni=barbered-mattocks.video-streams.org#🆔ar14n24b%20🔒%20VL-WS-N/A%20❔%20XX%2012ms
 
-# Ping: 562ms
-vmess://eyJhZGQiOiAiMTA0LjE4LjMzLjQ1IiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogInJhaXNpbmctYnJ1bmV0dGUtcG9pbnRpbmctb3JiaXQudHJ5Y2xvdWRmbGFyZS5jb20iLCAiaWQiOiAiZTZiMzliYWUtZWUzNy00NTY1LWI4YWYtOGJiMzUxODkwMTNiIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9lNmIzOWJhZS1lZTM3LTQ1NjUtYjhhZi04YmIzNTE4OTAxM2Itdm1lc3MiLCAicG9ydCI6IDQ0MywgInBzIjogIvCfj7PvuI8gU2hhdGFrVlBOIDgxMTAxNSIsICJzY3kiOiAiYWVzLTEyOC1nY20iLCAic25pIjogInJhaXNpbmctYnJ1bmV0dGUtcG9pbnRpbmctb3JiaXQudHJ5Y2xvdWRmbGFyZS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgIm5hbWUiOiAidjJnbyB8IPCfh7rwn4e4IFVTIHwgVk1FU1MgfCA3NjAifQ==#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20811015
+# Ping: 238ms
+vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.129.242:443?encryption=none&fp=firefox&host=joyfuller-altruists.quick-cdn.net&path=%2Fws&security=tls&sni=joyfuller-altruists.quick-cdn.net&type=ws#🆔ar14n24b%20🔒%20VL-WS-N/A%20❔%20XX%2015ms
 
-# Ping: 975ms
-vmess://eyJhZGQiOiIxMDQuMjEuNTcuODQiLCJhaWQiOiIwIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJuZXQiOiJ3cyIsInBhdGgiOiIvbE1uc1pVTjQvIiwicG9ydCI6Ijg0NDMiLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEM3OTg2QSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRlc3RfbmFtZSI6IlVTMTkiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIifQ==
+# Ping: 238ms
+vmess://eyJ2IjoiMiIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMTg4MTFEIiwiYWRkIjoiMTI5LjE0Ni4xNDMuODAiLCJwb3J0IjoiNDgxMTEiLCJpZCI6ImQ0NjAzY2MyLWUwZWUtNDY1MS04M2Y1LTFkYjViNzE2ODE3NyIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6IiJ9
 
-# Ping: 1061ms
-vmess://eyJhZGQiOiIxMDQuMTguMTkuMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJpZCI6IjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBDNkJCMDAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvbE1uc1pVTjQvIiwicG9ydCI6ODQ0MywicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBDNkJCMDAiLCJzY3kiOiJhdXRvIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoid3MiLCJ2IjoiMiJ9
+# Ping: 240ms
+ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@68.183.227.4:8080#🇸🇬07 | ⚡Telegram = t.me/ex_proxies
 
-# Ping: 1243ms
-vmess://eyJhZGQiOiIxODguMTE0Ljk5LjEzNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJpZCI6IjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwY3MiOiIiLCJwb3J0IjoiODQ0MyIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNjI2NkJEIiwic2N5IjoiYXV0byIsInNuaSI6InYycmF5MS5kb3phcHAueHl6IiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0=
+# Ping: 242ms
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.26.0.1:2052?path=%2Frain1226&security=none&encryption=none&host=eu02.123450908.xyz&type=ws#🆔v2ray1_ng%20🔓%20VL-WS-N/A%20❔%20XX%2038ms
 
-# Ping: 1333ms
-vmess://eyJhZGQiOiIxODguMTE0Ljk3LjYiLCJhaWQiOjAsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xNbnNaVU40LyIsInBvcnQiOjg0NDMsInBzIjoiQ0Eg8J+HqPCfh6YgfCBAUmF5ZGlrYWx4IHwgQ0UxMzBDIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+# Ping: 245ms
+vless://d2285863-72f2-4ba5-8046-21f5066877ab@140.248.145.242:443?&security=tls&fp=chrome&alpn=http/1.1&sni=piracy-android.video-streams.org&type=ws&headerType=none&host=piracy-android.video-streams.org&path=/ws#@proxy_online_net
 
-# Ping: 1359ms
-vmess://eyJhZGQiOiIxMDQuMTcuMC4xIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEM5NzJCNSIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwb3J0Ijo4NDQzLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEM5NzJCNSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+# Ping: 248ms
+vmess://eyJhZGQiOiI0Ny44OC43OS4xMSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1N2Y1YzJiZC1iYjc5LTRmZDgtZWVhMS1hODRkMWRkZjNhMjEiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMDJGOERFIiwibmV0Ijoid3MiLCJwYXRoIjoiLyIsInBvcnQiOjIwMjkyLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDAyRjhERSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 
-# Ping: 1487ms
-vmess://eyJhZGQiOiIxMDQuMjQuMC4xIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xNbnNaVU40LyIsInBjcyI6IiIsInBvcnQiOiI4NDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA5MjRBQkYiLCJzY3kiOiJhdXRvIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIiLCJ2Y24iOiIifQ==
+# Ping: 260ms
+vmess://eyJhZGQiOiIxNDkuODguMjMuMjA3IiwiYWlkIjowLCJob3N0Ijoid3cxMS5sZXZpa29namdmZGQuaXIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjE4MDAwIiwicHMiOiJTRyDwn4e48J+HrCB8IEBSYXlkaWthbHggfCBDQUYzNEYiLCJzbmkiOiJ3dzExLmxldmlrb2dqZ2ZkZC5pciIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 
-# Ping: 1493ms
-vmess://eyJhZGQiOiI0NS4xMzEuNC4yNTUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJuYW1lIjoiSVIg8J+HrvCfh7cgfCBAUmF5ZGlrYWx4IHwgOTQ5NEUzIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xNbnNaVU40LyIsInBvcnQiOjg0NDMsInBzIjoiSVIg8J+HrvCfh7cgfCBAUmF5ZGlrYWx4IHwgOTQ5NEUzIiwic2N5IjoiYXV0byIsInNuaSI6InYycmF5MS5kb3phcHAueHl6IiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+# Ping: 263ms
+vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.161.242:443?path=/ws&security=tls&encryption=none&host=barbered-mattocks.video-streams.org&fp=chrome&type=ws&allowInsecure=0&sni=barbered-mattocks.video-streams.org#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20921935
 
-# Ping: 1808ms
-vmess://eyJhZGQiOiIxODguMTE0Ljk3LjMiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJuYW1lIjoiQ0Eg8J+HqPCfh6YgfCBAUmF5ZGlrYWx4IHwgREFGRUUxIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xNbnNaVU40LyIsInBvcnQiOjg0NDMsInBzIjoiQ0Eg8J+HqPCfh6YgfCBAUmF5ZGlrYWx4IHwgREFGRUUxIiwic2N5IjoiYXV0byIsInNuaSI6InYycmF5MS5kb3phcHAueHl6IiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+# Ping: 265ms
+ss://YWVzLTI1Ni1jZmI6cDV3U2tiMnVNM3BLU1Mzag==@91.201.65.122:9074#🇮🇹02 | ⚡Telegram = t.me/ex_proxies
 
-# Ping: 2009ms
-vmess://eyJhZGQiOiIxNzIuNjQuODAuMSIsImFpZCI6IjAiLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJpZCI6IjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwb3J0Ijo4NDQzLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEEyNDA3RCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRlc3RfbmFtZSI6IlVTNDQiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQTI0MDdEIn0=
+# Ping: 268ms
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMQ3Zwcy0xOTktMTY4LTEzNi0xOTMtYmFrODQ0Mw==@49.51.39.148:443#@V2rayNGVPN > کانفیگ رایگان
 
-# Ping: 2321ms
+# Ping: 272ms
+vmess://eyJhZGQiOiI0Ny44My4xNzEuMTc2IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjU3ZjVjMmJkLWJiNzktNGZkOC1lZWExLWE4NGQxZGRmM2EyMSIsIm5hbWUiOiJISyDwn4et8J+HsCB8IEBSYXlkaWthbHggfCBERkRCQkMiLCJuZXQiOiJ3cyIsInBhdGgiOiIvIiwicG9ydCI6MjAyOTIsInBzIjoiSEsg8J+HrfCfh7AgfCBAUmF5ZGlrYWx4IHwgREZEQkJDIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+
+# Ping: 278ms
+ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@68.183.227.236:8080#🇸🇬14 | ⚡Telegram = t.me/ex_proxies
+
+# Ping: 286ms
+vmess://eyJhZGQiOiIxNzIuNjcuMTU2LjExNiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoidm1lc3MubGJ3NjY2LmRwZG5zLm9yZyIsImlkIjoiMGNmNmQ5NzAtM2YxZC00YWFlLWE5ODktOTJhOGY3NmFlM2RiIiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDA5Q0ZCQSIsIm5ldCI6IndzIiwicGF0aCI6Ii93cyIsInBvcnQiOjQ0MywicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAwOUNGQkEiLCJzY3kiOiJhdXRvIiwic25pIjoidm1lc3MubGJ3NjY2LmRwZG5zLm9yZyIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+
+# Ping: 292ms
+vless://51162c7a-c289-4a6a-abdb-6629f9b515cf@66.81.247.6:2087?path=/&security=tls&encryption=none&host=m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV&fp=chrome&type=ws&allowInsecure=0&sni=m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV#🇺🇸252554 | ⚡️Telegram = t.me/SOSkeyNET
+
+# Ping: 292ms
+trojan://fa44af33-4a12-4967-838a-23cbf2c1b21f@38.106.19.247:22301?security=tls&sni=qwec35.sadmartini.com#%F0%9F%87%BA%F0%9F%87%B8US-38.106.19.247-0627
+
+# Ping: 293ms
+vmess://eyJhZGQiOiI0Ny44Ni4xOTguNzUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InJlYWxuYW1lLmNoaW5hdGVsZWNvbWhrLmNvbSIsImlkIjoiZjBkMzk4N2YtODRmNS00MTdkLTk1YWQtMmEyZjNkZjJhMDBjIiwibmV0Ijoid3MiLCJwYXRoIjoiL3Nwbi5odG1sIiwicG9ydCI6ODAsInBzIjoiSEsg8J+HrfCfh7AgfCBAUmF5ZGlrYWx4IHwgRjEyQUYwIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwibmFtZSI6IkhLIPCfh63wn4ewIHwgQFJheWRpa2FseCB8IEYxMkFGMCJ9
+
+# Ping: 296ms
+vmess://eyJhZGQiOiIxMDMuMjI1LjIyLjU0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ3d3cuYmluZy5jb20iLCJpZCI6IjE3ZTQyYTUwLWRlYmUtNDYxZC05MWVhLTBmY2EzYjk5ZmI5ZiIsIm5hbWUiOiJISyDwn4et8J+HsCB8IEBSYXlkaWthbHggfCA0MUY2MzEiLCJuZXQiOiJ3cyIsInBhdGgiOiIvMTdlNDJhNTAtZGViZS00NjFkLTkxZWEtMGZjYTNiOTlmYjlmLXZtIiwicG9ydCI6NTY3ODAsInBzIjoiSEsg8J+HrfCfh7AgfCBAUmF5ZGlrYWx4IHwgNDFGNjMxIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+
+# Ping: 318ms
+vless://76fbf097-5e11-4d39-9cb5-838960308c98@141.193.213.21:2096?vcn=specialforces.asia&path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&alpn=h2&encryption=none&host=specialforces.asia&fp=chrome&type=ws&allowInsecure=0&sni=specialforces.asia#🆔ar14n24b%20🔒%20VL-WS-N/A%20❔%20XX%206ms
+
+# Ping: 323ms
+trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@3.38.185.207:443?security=tls&sni=3.38.185.207#%F0%9F%87%B0%F0%9F%87%B7KR-3.38.185.207-0844
+
+# Ping: 332ms
+vless://76fbf097-5e11-4d39-9cb5-838960308c98@141.193.213.20:2096?vcn=specialforces.asia&path=/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&security=tls&encryption=none&insecure=0&host=specialforces.asia&fp=chrome&type=ws&allowInsecure=0&sni=specialforces.asia#Tel@MARAMBASHI 🇬🇧
+
+# Ping: 336ms
+trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&sni=43.200.1.210#🇰🇷252497 | ⚡️Telegram = t.me/SOSkeyNET
+
+# Ping: 344ms
+trojan://7791bb300c8e7840b29e95b062148425@154.23.160.126:8444?allowInsecure=1&fp=chrome#⚡18 | ⚡Telegram = t.me/ex_proxies
+
+# Ping: 399ms
+vmess://eyJ2IjoiMiIsInBzIjoiS1Ig8J+HsPCfh7cgfCBAUmF5ZGlrYWx4IHwgQzFCQkY3IiwiYWRkIjoiMTMyLjE0NS44MC4yMzAiLCJwb3J0IjoiODAiLCJpZCI6IjUxNTU4NjBlLWQwN2QtNDZjMy05MTI4LTNhZmJkODQ2MjZjNyIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoiIiwidGxzIjoiIiwicGF0aCI6Ii9jY3R2MTMubTN1OCIsImhvc3QiOiJudWxsIn0=
+
+# Ping: 496ms
+vmess://eyJhZGQiOiIxNzIuNjQuMTU0LjIxMSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoicmFpc2luZy1icnVuZXR0ZS1wb2ludGluZy1vcmJpdC50cnljbG91ZGZsYXJlLmNvbSIsImlkIjoiZTZiMzliYWUtZWUzNy00NTY1LWI4YWYtOGJiMzUxODkwMTNiIiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDA4QTBEMSIsIm5ldCI6IndzIiwicGF0aCI6Ii9lNmIzOWJhZS1lZTM3LTQ1NjUtYjhhZi04YmIzNTE4OTAxM2Itdm1lc3MiLCJwb3J0Ijo0NDMsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMDhBMEQxIiwic2N5IjoiYXV0byIsInNuaSI6InJhaXNpbmctYnJ1bmV0dGUtcG9pbnRpbmctb3JiaXQudHJ5Y2xvdWRmbGFyZS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+
+# Ping: 585ms
+vmess://eyJhZGQiOiIxMDQuMTcuMjE1LjE0OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoicmFpc2luZy1icnVuZXR0ZS1wb2ludGluZy1vcmJpdC50cnljbG91ZGZsYXJlLmNvbSIsImlkIjoiZTZiMzliYWUtZWUzNy00NTY1LWI4YWYtOGJiMzUxODkwMTNiIiwibmV0Ijoid3MiLCJwYXRoIjoiL2U2YjM5YmFlLWVlMzctNDU2NS1iOGFmLThiYjM1MTg5MDEzYi12bWVzcyIsInBvcnQiOjQ0MywicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAxODcxQzIiLCJzY3kiOiJhdXRvIiwic25pIjoicmFpc2luZy1icnVuZXR0ZS1wb2ludGluZy1vcmJpdC50cnljbG91ZGZsYXJlLmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMTg3MUMyIn0=
+
+# Ping: 612ms
 vmess://eyJhZGQiOiIxNzIuNjYuMjAzLjY3IiwiYWlkIjowLCJob3N0Ijoidm1lc3MubGJ3NjY2LmRwZG5zLm9yZyIsImlkIjoiMGNmNmQ5NzAtM2YxZC00YWFlLWE5ODktOTJhOGY3NmFlM2RiIiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDBDOEU5OCIsIm5ldCI6IndzIiwicGF0aCI6Ii93cyIsInBvcnQiOjQ0MywicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAwQzhFOTgiLCJzY3kiOiJhdXRvIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoidm1lc3MubGJ3NjY2LmRwZG5zLm9yZyIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 
-# Ping: 2587ms
-vmess://eyJhZGQiOiIxODguMTE0Ljk5LjEzNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoidm1lc3MubGJ3NjY2LmRwZG5zLm9yZyIsImlkIjoiMGNmNmQ5NzAtM2YxZC00YWFlLWE5ODktOTJhOGY3NmFlM2RiIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3dzIiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAwRkM1ODUiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0=
+# Ping: 680ms
+vmess://eyJhZGQiOiIxMDQuMTguMTkuMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJpZCI6IjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBDNkJCMDAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvbE1uc1pVTjQvIiwicG9ydCI6ODQ0MywicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBDNkJCMDAiLCJzY3kiOiJhdXRvIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoid3MiLCJ2IjoiMiJ9
 
-# Ping: 2719ms
-vmess://eyJhZGQiOiIxNzIuNjQuMTU1LjIwOSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJpZCI6IjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwY3MiOiIiLCJwb3J0Ijo4NDQzLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEY2MERCNSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiIsInZjbiI6IiIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBGNjBEQjUifQ==
+# Ping: 713ms
+vmess://eyJhZGQiOiIxMDQuMjcuMC4xIiwiYWlkIjoiMCIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xNbnNaVU40LyIsInBvcnQiOiI4NDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBCQTNEOEYiLCJzY3kiOiJhdXRvIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJ0ZXN0X25hbWUiOiJVUzM2IiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 
-# Ping: 2818ms
-vmess://eyJhZGQiOiIxNzIuNjQuMTQ3LjIzOSIsImFpZCI6IjAiLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJpZCI6IjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwb3J0Ijo4NDQzLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDk0OEYzNyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRlc3RfbmFtZSI6IlVTMzQiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgOTQ4RjM3In0=
+# Ping: 733ms
+vmess://eyJhZGQiOiAiMTA0LjE4LjMzLjQ1IiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogInJhaXNpbmctYnJ1bmV0dGUtcG9pbnRpbmctb3JiaXQudHJ5Y2xvdWRmbGFyZS5jb20iLCAiaWQiOiAiZTZiMzliYWUtZWUzNy00NTY1LWI4YWYtOGJiMzUxODkwMTNiIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9lNmIzOWJhZS1lZTM3LTQ1NjUtYjhhZi04YmIzNTE4OTAxM2Itdm1lc3MiLCAicG9ydCI6IDQ0MywgInBzIjogIvCfj7PvuI8gU2hhdGFrVlBOIDgxMTAxNSIsICJzY3kiOiAiYWVzLTEyOC1nY20iLCAic25pIjogInJhaXNpbmctYnJ1bmV0dGUtcG9pbnRpbmctb3JiaXQudHJ5Y2xvdWRmbGFyZS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgIm5hbWUiOiAidjJnbyB8IPCfh7rwn4e4IFVTIHwgVk1FU1MgfCA3NjAifQ==#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20811015
 
-# Ping: 2862ms
+# Ping: 1042ms
+vmess://eyJhZGQiOiIxMDQuMjUuMC4xIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDA2NDdBOCIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwb3J0Ijo4NDQzLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDA2NDdBOCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+
+# Ping: 1105ms
+vmess://eyJhZGQiOiIxMDQuMjQuMC4xIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xNbnNaVU40LyIsInBjcyI6IiIsInBvcnQiOiI4NDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA5MjRBQkYiLCJzY3kiOiJhdXRvIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIiLCJ2Y24iOiIifQ==
+
+# Ping: 1303ms
 vmess://eyJhZGQiOiIxMDQuMjQuMjAwLjk0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEM3RUQ5MyIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwb3J0Ijo4NDQzLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEM3RUQ5MyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 
-# Ping: 3056ms
-vmess://eyJhZGQiOiIxMDQuMjUuMC4xIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDA2NDdBOCIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwb3J0Ijo4NDQzLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDA2NDdBOCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+# Ping: 2077ms
+vmess://eyJhZGQiOiIxMDQuMTguMC4xIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6ImNocm9tZSIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xNbnNaVU40LyIsInBvcnQiOiI4NDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBENkI4ODMiLCJzY3kiOiJhdXRvIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+
+# Ping: 2829ms
+vmess://eyJhZGQiOiIxNzIuNjQuMTU1LjIwOSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJpZCI6IjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwY3MiOiIiLCJwb3J0Ijo4NDQzLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEY2MERCNSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiIsInZjbiI6IiIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBGNjBEQjUifQ==
+
+# Ping: 2958ms
+vmess://eyJhZGQiOiIxMDQuMTguMzcuMTE2IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwiaWQiOiIwY2Y2ZDk3MC0zZjFkLTRhYWUtYTk4OS05MmE4Zjc2YWUzZGIiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMjk0MUFFIiwibmV0Ijoid3MiLCJwYXRoIjoiL3dzIiwicG9ydCI6ODAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMjk0MUFFIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+
+# Ping: 3102ms
+vmess://eyJhZGQiOiIxMDQuMTYuMC4xIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwiaWQiOiIwY2Y2ZDk3MC0zZjFkLTRhYWUtYTk4OS05MmE4Zjc2YWUzZGIiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRUM4NTgxIiwibmV0Ijoid3MiLCJwYXRoIjoiL3dzIiwicG9ydCI6ODAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRUM4NTgxIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+
+# Ping: 3521ms
+vless://b538377e-c372-414d-bd02-becfed21852f@162.159.249.219:443?path=/u7HtaBd&security=tls&encryption=none&insecure=0&host=shazam.wbciran.com&fp=chrome&type=ws&allowInsecure=0&sni=shazam.wbciran.com#@Nexus_Panell چنل تلگرام
+
+# Ping: 4052ms
+vmess://eyJhZGQiOiIxMDQuMjcuMC4xIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwiaWQiOiIwY2Y2ZDk3MC0zZjFkLTRhYWUtYTk4OS05MmE4Zjc2YWUzZGIiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvd3MiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA1MDQ5MDAiLCJzY3kiOiJhdXRvIiwic25pIjoidm1lc3MubGJ3NjY2LmRwZG5zLm9yZyIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiIsInZjbiI6IiJ9
+
+# Ping: 4103ms
+vmess://eyJhZGQiOiIxMDQuMTYuMC4xIiwiYWlkIjoiMCIsImFscG4iOiJodHRwLzEuMSIsImVkIjoyMDQ4LCJlaCI6IlNlYy1XZWJTb2NrZXQtUHJvdG9jb2wiLCJmcCI6IiIsImhvc3QiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwiaWQiOiIwY2Y2ZDk3MC0zZjFkLTRhYWUtYTk4OS05MmE4Zjc2YWUzZGIiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMTI1Q0FDIiwibmV0Ijoid3MiLCJwYXRoIjoiL3dzIiwicG9ydCI6NDQzLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDEyNUNBQyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+
+# Ping: 4350ms
+vmess://eyJhZGQiOiIxMDQuMTcuMC4xIiwiYWlkIjoiMCIsImFscG4iOiJodHRwLzEuMSIsImZwIjoiY2hyb21lIiwiaG9zdCI6InZtZXNzLmxidzY2Ni5kcGRucy5vcmciLCJpZCI6IjBjZjZkOTcwLTNmMWQtNGFhZS1hOTg5LTkyYThmNzZhZTNkYiIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA4QjgxMzYiLCJuZXQiOiJ3cyIsInBhdGgiOiIvd3M/ZWQ9MjA0OCIsInBvcnQiOjgwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDhCODEzNiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwidGxzIjoibm9uZSIsInR5cGUiOiItLS0iLCJ2IjoiMiJ9
+
+# Ping: 4408ms
+vmess://eyJhZGQiOiIxMDQuMTguMC4xIiwiYWlkIjoiMCIsImFscG4iOiJodHRwLzEuMSIsImZwIjoiY2hyb21lIiwiaG9zdCI6InZtZXNzLmxidzY2Ni5kcGRucy5vcmciLCJpZCI6IjBjZjZkOTcwLTNmMWQtNGFhZS1hOTg5LTkyYThmNzZhZTNkYiIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA1ODVDN0MiLCJuZXQiOiJ3cyIsInBhdGgiOiIvd3M/ZWQ9MjA0OCIsInBvcnQiOjgwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDU4NUM3QyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 
