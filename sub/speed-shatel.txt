@@ -1,24 +1,18 @@
 # VPN Checker - Speed Tested Configs (shatel)
-# Generated: 2026-12-30T12:31:43Z
+# Generated: 2026-12-30T15:37:38Z
 # IP: 192.168.2.40
-# Total Working: 6
+# Total Working: 4
 # Sorted by: Speed (desc), then Ping (asc)
 #
-# Speed: 4.00 Mbps | Ping: 182ms
+# Speed: 6.48 Mbps | Ping: 184ms
 ss://YWVzLTI1Ni1jZmI6OVh3WXlac0s4U056UUR0WQ==@91.201.65.122:9059#%F0%9F%87%AE%F0%9F%87%B9IT-91.201.65.122-5267
 
-# Speed: 3.87 Mbps | Ping: 181ms
+# Speed: 5.73 Mbps | Ping: 246ms
+vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@5.61.28.51:443?security=tls&encryption=none&insecure=0&host=%2F&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=v5p.sabermusic.ir#🆔ar14n24b%20🔒%20VL-TCP-N/A%20❔%20XX%20217ms
+
+# Speed: 5.66 Mbps | Ping: 162ms
 ss://YWVzLTI1Ni1jZmI6U241QjdqVHFyNzZhQ0pUOA==@91.201.65.122:9097#%F0%9F%87%AE%F0%9F%87%B9IT-91.201.65.122-5271
 
-# Speed: 3.76 Mbps | Ping: 176ms
-ss://YWVzLTI1Ni1jZmI6VHlOa0dtcDloczZlR3BESw==@91.201.65.122:9092#%F0%9F%87%AE%F0%9F%87%B9IT-91.201.65.122-5272
-
-# Speed: 3.75 Mbps | Ping: 166ms
-ss://YWVzLTI1Ni1jZmI6cDV3U2tiMnVNM3BLU1Mzag==@91.201.65.122:9074#%F0%9F%87%AE%F0%9F%87%B9IT-91.201.65.122-5270
-
-# Speed: 3.45 Mbps | Ping: 175ms
+# Speed: 4.56 Mbps | Ping: 170ms
 ss://YWVzLTI1Ni1jZmI6YjhLa05EakVkNVFxRnlSbQ==@91.201.65.122:9002#%F0%9F%87%AE%F0%9F%87%B9IT-91.201.65.122-5266
-
-# Speed: 0.00 Mbps | Ping: 299ms
-trojan://81f683c3f594588c69c9494526a57f3d@171.15.37.203:59443?sni=ja304.magiclampcloud.cn&type=tcp#[220411] - 🌍 Unknown | @freenettir
 
